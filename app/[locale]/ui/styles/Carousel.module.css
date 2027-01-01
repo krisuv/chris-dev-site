@@ -1,0 +1,51 @@
+.embla {
+  --slide-spacing: 72px;
+  --slide-size: 264px;
+}
+
+.embla__viewport {
+  overflow: hidden;
+  position: relative;
+  padding-inline: 16px;
+
+  &::before {
+    position: absolute;
+    z-index: 1;
+    top: 0;
+    left: -16px;
+    content: '';
+    height: 100%;
+    width: 36px;
+    background: linear-gradient(
+      to right,
+      var(--color-primary-900),
+      rgb(from var(--color-primary-900) r g b / 0)
+    );
+  }
+
+  &::after {
+    position: absolute;
+    top: 0;
+    right: -8px;
+    content: '';
+    height: 100%;
+    width: 86px;
+    background: linear-gradient(
+      to left,
+      var(--color-primary-900),
+      rgb(from var(--color-primary-900) r g b / 0)
+    );
+  }
+}
+
+.embla__container {
+  display: flex;
+  touch-action: pan-y pinch-zoom;
+  margin-left: calc(var(--slide-spacing) * -1);
+}
+
+.embla__slide {
+  flex: 0 0 calc(var(--slide-size) + var(--slide-spacing));
+  min-width: 0;
+  padding-left: var(--slide-spacing);
+}
