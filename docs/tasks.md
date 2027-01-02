@@ -1,5 +1,8 @@
 # Task Management for the Personal Website
 
+**Agents must never commit or push.** Only humans perform the commit, merge and branch cleanup steps below.
+Agents follow the [repository-wide instructions](../AGENTS.md) and leave changes local for review.
+
 This document describes a lightweight system to manage work on this personal site (blog, contact form, about page, etc.) without needing a full
 Jira‑style tool.
 
@@ -239,7 +242,7 @@ CHRIS_DEV-13 covered blog cards. CHRIS_DEV-14 introduces the website documentati
 
 | ID                                       | Title                                             | Type | Status | Branch            |
 | ---------------------------------------- | ------------------------------------------------- | ---- | ------ | ----------------- |
-| [CHRIS_DEV-15](../tasks/CHRIS_DEV-15.md) | Replace the theme, typography and shared layouts  | feat | todo   | feat/CHRIS_DEV-15 |
+| [CHRIS_DEV-15](../tasks/CHRIS_DEV-15.md) | Replace the theme, typography and shared layouts  | feat | review | feat/CHRIS_DEV-15 |
 | [CHRIS_DEV-16](../tasks/CHRIS_DEV-16.md) | Rebuild the panoramic footer and install favicons | feat | todo   | feat/CHRIS_DEV-16 |
 | [CHRIS_DEV-17](../tasks/CHRIS_DEV-17.md) | Rebuild the header, navigation and settings       | feat | todo   | feat/CHRIS_DEV-17 |
 

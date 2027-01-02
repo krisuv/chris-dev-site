@@ -12,11 +12,11 @@ export interface BlogCategoryChipProps {
 }
 
 const blogCategoryChipStyles: Record<BlogCategory, string> = {
-  [BlogCategory.FRONTEND]: 'bg-success-700 text-success-200',
-  [BlogCategory.BACKEND]: 'bg-error-700 text-error-200',
-  [BlogCategory.FULL_STACK]: 'bg-warning-700 text-warning-200',
-  [BlogCategory.MANAGEMENT]: 'bg-secondary-700 text-secondary-200',
-  [BlogCategory.PHILOSOPHY]: 'bg-accent-700 text-accent-100',
+  [BlogCategory.FRONTEND]: 'bg-category-frontend-background text-category-frontend-text',
+  [BlogCategory.BACKEND]: 'bg-category-backend-background text-category-backend-text',
+  [BlogCategory.FULL_STACK]: 'bg-category-programming-background text-category-programming-text',
+  [BlogCategory.MANAGEMENT]: 'bg-category-management-background text-category-management-text',
+  [BlogCategory.PHILOSOPHY]: 'bg-category-ideas-background text-category-ideas-text',
 };
 
 const blogCategoryIcons: Record<BlogCategory, IconComponent> = {
@@ -28,11 +28,11 @@ const blogCategoryIcons: Record<BlogCategory, IconComponent> = {
 };
 
 const blogCategoryIconStyles: Record<BlogCategory, string> = {
-  [BlogCategory.FRONTEND]: 'fill-success-200',
-  [BlogCategory.BACKEND]: 'stroke-error-200',
-  [BlogCategory.FULL_STACK]: 'fill-warning-200',
-  [BlogCategory.MANAGEMENT]: 'fill-secondary-200',
-  [BlogCategory.PHILOSOPHY]: 'fill-accent-100',
+  [BlogCategory.FRONTEND]: 'fill-category-frontend-text',
+  [BlogCategory.BACKEND]: 'stroke-category-backend-text',
+  [BlogCategory.FULL_STACK]: 'fill-category-programming-text',
+  [BlogCategory.MANAGEMENT]: 'fill-category-management-text',
+  [BlogCategory.PHILOSOPHY]: 'fill-category-ideas-text',
 };
 
 export default function BlogCategoryChip(props: BlogCategoryChipProps) {

@@ -1,11 +1,5 @@
 {
   "Shared": {
-    "Language": {
-      "en": "Englisch",
-      "pl": "Polnisch",
-      "de": "Deutsch",
-      "es": "Spanisch"
-    },
     "Navigation": {
       "main-menu": "Hauptmenü",
       "main-page": "Startseite",
@@ -22,82 +16,12 @@
     }
   },
   "HomePage": {
-    "title": "Hallo Welt!",
-    "A11ySection": {
-      "title": "Barrierefreiheit von Anfang an",
-      "paragraph1": "Barrierefreiheit ist kein Nachgedanke — ich baue sie von Anfang an ein. Semantisches HTML, Tastaturnavigation und korrekte ARIA-Attribute sind fester Bestandteil jedes Komponenten, das ich schreibe.",
-      "paragraph2": "Ich halte mich an WCAG-Richtlinien und teste mit Screenreadern, damit Interfaces für alle funktionieren, unabhängig davon, wie sie das Web nutzen.",
-      "interactiveText": "Benutze die Steuerelemente unten, um diesen Text zu verändern",
-      "ColorContrastItem": {
-        "label": "Farbkontrast",
-        "description": "Farbkontrast misst den wahrgenommenen Helligkeitsunterschied zwischen Vorder- und Hintergrundfarbe. WCAG 2.1 erfordert ein Mindestverhältnis von 4,5:1 für normalen Text (AA) und 7:1 für erhöhte Lesbarkeit (AAA).",
-        "helperText": {
-          "fail": "Unzureichender Kontrast — erfüllt keine WCAG-Anforderung. Versuche eine hellere oder dunklere Farbe.",
-          "a": "Erfüllt Stufe A — nur für großen oder fetten Text geeignet.",
-          "aa": "Erfüllt Stufe AA — der empfohlene Standard für die meisten Texte.",
-          "aaa": "Erfüllt Stufe AAA — maximaler Kontrast für optimale Lesbarkeit."
-        }
-      },
-      "FontSizeItem": {
-        "label": "Schriftgröße",
-        "description": "Die Schriftgröße beeinflusst direkt die Lesbarkeit. Unterhalb von 12px wird Text für die meisten Nutzer schwer lesbar. 16px ist der Browser-Standard und gilt als barrierefreie Grundlage.",
-        "score": {
-          "error": "Zu klein",
-          "warning": "Grenzwertig",
-          "success": "Gut"
-        },
-        "helperText": {
-          "error": "Zu klein für komfortables Lesen. Auf mindestens 12px erhöhen.",
-          "warning": "Lesbar, aber grenzwertig. 16px oder mehr wird empfohlen.",
-          "success": "Gute Größe für barrierefreies und komfortables Lesen."
-        }
-      }
-    },
-    "LanguageSection": {
-      "title": "Fremdsprachen",
-      "paragraph1": "Fremdsprachen faszinieren mich seit jeher – nicht nur als Kommunikationsmittel, sondern als Fenster in andere Kulturen und Denkweisen.",
-      "paragraph2": "Ich lerne aktiv neue Sprachen und versuche, sie im Alltag zu nutzen. Jede neue Sprache eröffnet mir eine neue Art, die Welt zu verstehen."
-    },
-    "HeroSection": {
-      "heading-top": "Chris schafft",
-      "heading-bottom": "alles gut",
-      "groups": {
-        "interfaces": {
-          "title": "Moderne Interfaces",
-          "description": "Ich entwickle Interfaces, die sich vom ersten Moment an flüssig und sauber anfühlen. Mit React, Next.js und einem komponentenbasierten Ansatz achte ich auf Performance, Struktur und Details, die Nutzer sofort wahrnehmen. Von Figma bis zur Produktion halte ich alles konsistent, skalierbar und nachvollziehbar."
-        },
-        "systems": {
-          "title": "Robuste Systeme",
-          "description": "Ich baue Backend-Systeme, die ihre Aufgabe zuverlässig erfüllen und nicht im Weg stehen. Node.js mit NestJS oder Express nutze ich für APIs und Integrationen. Klare Struktur, keine unnötige Komplexität und Systeme, die wachsen können, ohne sofort zu brechen. Ich arbeite mit SQL und NoSQL, je nachdem, was für den Anwendungsfall wirklich passt."
-        },
-        "tools": {
-          "title": "Werkzeuge, die liefern",
-          "description": "TypeScript hält den Code konsistent und gut vorhersehbar. Linux ist meine tägliche Arbeitsumgebung. In Figma werden Ideen greifbar, bevor daraus echte Interfaces entstehen. Ich achte auf saubere Commits, arbeite sicher in Agile-Setups und dokumentiere klar in Tools wie Notion, Google Docs oder Confluence."
-        }
-      }
-    },
-    "ContactSection": {
-      "title": "Folge mir in den sozialen Medien",
-      "paragraph": "Melde dich über einen der folgenden Kanäle. Ob Jobangebot, Projektidee oder einfach eine Frage — ich freue mich immer, in Kontakt zu kommen.",
-      "items": {
-        "linkedin": {
-          "header": "Linkedin",
-          "content": "Mein berufliches Profil und Networking in der Branche"
-        },
-        "github": {
-          "header": "GitHub",
-          "content": "Entdecke meine Open-Source-Repositories und Beiträge."
-        },
-        "contact": {
-          "header": {
-            "prefix": "Fragen?",
-            "highlight": "Kontaktiere",
-            "suffix": "mich direkt!"
-          },
-          "content": "Schreib mir eine E-Mail an 1krzysztof.bujalski@gmail.com oder nutze das dedizierte Kontaktformular für eine ausführlichere Anfrage.",
-          "formLink": "➤ Zum Kontaktformular"
-        }
-      }
-    }
+    "title": "Hallo Welt!"
+  },
+  "NotFound": {
+    "code": "Fehler 404",
+    "title": "Dieser Baustein fehlt",
+    "description": "Die gesuchte Seite ist umgezogen oder wurde nie gebaut. Alles andere steht an seinem Platz.",
+    "home": "Zurück zur Startseite"
   }
 }

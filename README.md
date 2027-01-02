@@ -1,5 +1,5 @@
 # Chris Dev Site
 
-This repository contains my personal developer website, built with Next.js (App Router), TypeScript, and React. The site is fully internationalized using next-intl v4 with locale-prefixed routes such as `/pl`, `/en`, and `/de`, so all public pages can be translated and navigated consistently. It will expose a small but complete product-style surface: a landing page with a clear call to action, an about section, a contact form that actually submits data, a blog with localized articles, and room for future “lab” apps or demos.
+My personal developer website showcases my work and technical experience on the Home page, available in English, German and Polish. The About, Blog and Contact pages are works in progress.
 
-Under the hood, the project is wired with modern tooling: ESLint + Prettier + lint-staged + Husky for consistent code quality and clean commits, Vitest for unit tests, and Playwright for end-to-end tests. The goal is not just to show UI work, but to demonstrate how I structure a real-world full-stack application: typed configuration, i18n-aware routing, disciplined Git workflows (task-based branches and commit messages), and CI-ready test and lint pipelines. As the project evolves, I’ll extend it with a Postgres-backed blog and contact/newsletter flows to showcase backend and database work alongside the front end.
+Built with Next.js, React and TypeScript.
