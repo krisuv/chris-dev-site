@@ -48,7 +48,7 @@ Recommended template:
 - [ ] Invalid email addresses show a clear error
 - [ ] Success message is localized in all supported languages
 
-You can keep each task as a separate section in this file or as rows in a table (see Section 6).
+Keep each redesign task in its own file under [tasks](../tasks/) at the project root and link it from [the redesign index](#65-website-redesign).
 
 ———
 
@@ -62,7 +62,7 @@ Use a project prefix plus an incrementing number that matches your external task
   - CHRIS_DEV – short code for this project.
   - <number> – integer, starting at 1.
 - Example IDs:
-  - CHRIS_DEV-1, CHRIS_DEV-2, CHRIS_DEV-10, CHRIS_DEV-101, …
+  - CHRIS_DEV-1, CHRIS_DEV-2, CHRIS_DEV-10, CHRIS_DEV-102, …
 
 This format is compatible with common tooling and matches the IDs used in your task board.
 
@@ -104,7 +104,7 @@ Rules:
 This is the intended loop for each task:
 
 1. Create a task entry
-   - Add a new task to docs/tasks.md (or your task board) with:
+   - Create `tasks/CHRIS_DEV-<number>.md` and add a linked row in `docs/tasks.md` with:
      - Unique CHRIS_DEV-<number> ID.
      - Title, Type, Status=todo, and Acceptance criteria.
 2. Create a branch
@@ -219,21 +219,73 @@ Below is an initial backlog tailored to this site (blog, contact, about page, i1
 You can:
 
 - Start by picking a theme (e.g. Foundation & layout).
-- Take the lowest numbered todo task.
+- Follow the priority order in the relevant backlog.
 - Create the branch as specified in the table.
 - Update this file as you progress.
+
+### 6.5 Website redesign
+
+CHRIS_DEV-13 covered blog cards. CHRIS_DEV-14 introduces the website documentation only. Use the tasks below for the redesign, including work that overlaps the original suggested backlog. Complete **[CHRIS_DEV-18](../tasks/CHRIS_DEV-18.md)** first in Pages and features so [Home](../tasks/CHRIS_DEV-19.md) ships with Playwright coverage. Each branch listed here is planned.
+
+#### Shared acceptance criteria
+
+- [ ] Include tests on the same branch as each implementation change. Add or update Vitest tests for changed logic and use React Testing Library for component behaviour. Cover affected user journeys with Playwright, including relevant failure cases. Replace obsolete assertions as behaviour changes.
+- [ ] Run `npm run test:unit -- --run` and `npm run test:e2e` before review. Resolve failures and report the results with the task.
+- Follow the [website guide](website-docs/README.md) for current Penpot frames, layout and copy. Use the [motion](website-docs/09-animations.md) and [language](website-docs/10-languages.md) specifications where they take precedence.
+- Check every UI change in both themes at phone, tablet and desktop widths. Use the existing i18n system and verify English, Polish and German before release. Provide a static reduced-motion state for every animation.
+- Treat proposals in the linked specifications as options pending agreement, including those mentioned in checklists. Record the decision in the relevant task before implementing it. Follow the [roadmap](website-docs/13-gaps-and-roadmap.md) for missing inputs and never publish placeholders.
+
+#### Design and shared layout
+
+| ID                                       | Title                                             | Type | Status | Branch            |
+| ---------------------------------------- | ------------------------------------------------- | ---- | ------ | ----------------- |
+| [CHRIS_DEV-15](../tasks/CHRIS_DEV-15.md) | Replace the theme, typography and shared layouts  | feat | todo   | feat/CHRIS_DEV-15 |
+| [CHRIS_DEV-16](../tasks/CHRIS_DEV-16.md) | Rebuild the panoramic footer and install favicons | feat | todo   | feat/CHRIS_DEV-16 |
+| [CHRIS_DEV-17](../tasks/CHRIS_DEV-17.md) | Rebuild the header, navigation and settings       | feat | todo   | feat/CHRIS_DEV-17 |
+
+#### Pages and features
+
+| ID                                       | Title                                              | Type  | Status | Branch             |
+| ---------------------------------------- | -------------------------------------------------- | ----- | ------ | ------------------ |
+| [CHRIS_DEV-18](../tasks/CHRIS_DEV-18.md) | Establish Playwright tests for the local site      | chore | todo   | chore/CHRIS_DEV-18 |
+| [CHRIS_DEV-19](../tasks/CHRIS_DEV-19.md) | Rebuild Home and animate the orange-to-brick story | feat  | todo   | feat/CHRIS_DEV-19  |
+| [CHRIS_DEV-20](../tasks/CHRIS_DEV-20.md) | Replace the About placeholder                      | feat  | todo   | feat/CHRIS_DEV-20  |
+| [CHRIS_DEV-21](../tasks/CHRIS_DEV-21.md) | Build the Blog, post pages and Home carousel       | feat  | todo   | feat/CHRIS_DEV-21  |
+| [CHRIS_DEV-22](../tasks/CHRIS_DEV-22.md) | Build and deliver human and AI contact forms       | feat  | todo   | feat/CHRIS_DEV-22  |
+| [CHRIS_DEV-23](../tasks/CHRIS_DEV-23.md) | Build the privacy policy page                      | feat  | todo   | feat/CHRIS_DEV-23  |
+| [CHRIS_DEV-24](../tasks/CHRIS_DEV-24.md) | Build the 404 and server error pages               | feat  | todo   | feat/CHRIS_DEV-24  |
+
+#### Content and release
+
+| ID                                       | Title                               | Type  | Status | Branch             |
+| ---------------------------------------- | ----------------------------------- | ----- | ------ | ------------------ |
+| [CHRIS_DEV-25](../tasks/CHRIS_DEV-25.md) | Prepare English source copy         | feat  | todo   | feat/CHRIS_DEV-25  |
+| [CHRIS_DEV-26](../tasks/CHRIS_DEV-26.md) | Prepare Polish copy                 | feat  | todo   | feat/CHRIS_DEV-26  |
+| [CHRIS_DEV-27](../tasks/CHRIS_DEV-27.md) | Prepare German copy                 | feat  | todo   | feat/CHRIS_DEV-27  |
+| [CHRIS_DEV-28](../tasks/CHRIS_DEV-28.md) | Prepare search and sharing metadata | feat  | todo   | feat/CHRIS_DEV-28  |
+| [CHRIS_DEV-29](../tasks/CHRIS_DEV-29.md) | Verify the redesign before launch   | chore | todo   | chore/CHRIS_DEV-29 |
+
+#### Later work
+
+| ID                                       | Title                                                    | Type | Status | Branch            |
+| ---------------------------------------- | -------------------------------------------------------- | ---- | ------ | ----------------- |
+| [CHRIS_DEV-30](../tasks/CHRIS_DEV-30.md) | Restore project descriptions when real work is available | feat | todo   | feat/CHRIS_DEV-30 |
+| [CHRIS_DEV-31](../tasks/CHRIS_DEV-31.md) | Enable newsletter signup after design and privacy review | feat | todo   | feat/CHRIS_DEV-31 |
+| [CHRIS_DEV-32](../tasks/CHRIS_DEV-32.md) | Connect page scenes with horizontal motion               | feat | todo   | feat/CHRIS_DEV-32 |
+| [CHRIS_DEV-33](../tasks/CHRIS_DEV-33.md) | Update German proficiency after confirmation             | feat | todo   | feat/CHRIS_DEV-33 |
 
 ———
 
 ## 7. How to add a new task
 
 1. Pick the next number:
-   - If the last task is CHRIS_DEV-12, the next is CHRIS_DEV-13.
+   - Use the highest ID in the index plus one.
 2. Decide on:
    - Type (feat, fix, chore, docs, refactor).
    - Title and brief description.
-3. Add it under the relevant theme/table (or in your task board) with:
-   - ID, Title, Type, Status=todo, and a planned Branch name.
+3. Create a file using the [task structure](#1-task-structure) and link it under the relevant theme.
+   - For example, link to `../tasks/CHRIS_DEV-17.md` from this index. From a task file, link to specifications using `../docs/website-docs/` and to sibling tasks using their filenames.
+   - Keep the ID, title, type, status and planned branch in sync between the file and its index row.
 4. When starting work:
    - Create the branch using the Branch name.
    - Change Status to in-progress.
