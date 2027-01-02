@@ -4,7 +4,7 @@ These files describe in words what the Chris.dev website contains, how it looks,
 
 ## Penpot and these files
 
-**[The "Personal Site" project in Penpot](https://design.penpot.app/?screen=workspace&team-id=e7772416-37f3-8062-8009-2918642b0d3f&file-id=48990264-9594-81a5-8009-2d2a6c6d70d3&page-id=ac5aff98-f82c-80c3-8009-2d28fedddb52) holds both the design and the page content.** The exact copy lives there and is not repeated here.
+**[The "Personal Site" project in Penpot](https://design.penpot.app/?screen=workspace&team-id=e7772416-37f3-8062-8009-2918642b0d3f&file-id=48990264-9594-81a5-8009-2d2a6c6d70d3&page-id=ac5aff98-f82c-80c3-8009-2d28fedddb52) contains the screen layouts, component designs and actual page copy.** When you have access, consult the relevant frames directly. These files summarize the content and identify samples, drafts and placeholders that must stay out of production.
 
 | You need                                                 | Go to                                                               |
 | -------------------------------------------------------- | ------------------------------------------------------------------- |

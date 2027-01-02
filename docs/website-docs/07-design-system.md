@@ -91,23 +91,23 @@ Everything starts from body text at 16 px. All other sizes come from one scale: 
 
 **Merriweather Sans** is used for headings, the logo and buttons. **DM Sans** is used for everything else. The one addition is **DM Mono** for code in blog posts (proposal). Headings are strong and compact, without an outline. Text has generous line height for comfortable reading and is aligned to the left. Both typefaces must cover Polish and German characters.
 
-| Style                                         | Desktop | Tablet | Phone        | Weight | Line height |
-| --------------------------------------------- | ------- | ------ | ------------ | ------ | ----------- |
-| Home title and the title of its final section | 42 px   | 36 px  | 24 and 28 px | 800    | 1.2         |
-| Title of other pages                          | 36 px   | 36 px  | 28 px        | 800    | 1.2         |
-| Section heading                               | 32 px   | 32 px  | 24 px        | 800    | 1.2         |
-| Title of the featured post                    | 36 px   | 32 px  | 24 px        | 800    | 1.2         |
-| Title on a post card                          | 24 px   | 20 px  | 20 px        | 800    | 1.35        |
-| Small heading, language name                  | 20 px   | 20 px  | 20 px        | 700    | 1.35        |
-| Text beside the falling orange                | 24 px   | 20 px  | 20 px        | 500    | 1.6         |
-| Testimonial quote                             | 20 px   | 20 px  | 18 px        | 400    | 1.6         |
-| Body text                                     | 16 px   | 16 px  | 16 px        | 400    | 2.0         |
-| Card description, field value                 | 16 px   | 16 px  | 16 px        | 400    | 1.75        |
-| Menu                                          | 18 px   | 18 px  | 18 px        | 600    | 1.4         |
-| Button                                        | 18 px   | 18 px  | 18 px        | 800    | 1.4         |
-| Form message                                  | 16 px   | 16 px  | 16 px        | 500    | 1.5         |
-| Field label                                   | 14 px   | 14 px  | 14 px        | 600    | 1.3         |
-| Hint at a field                               | 14 px   | 14 px  | 14 px        | 500    | 1.3         |
+| Style                                         | Desktop | Tablet | Phone | Weight | Line height |
+| --------------------------------------------- | ------- | ------ | ----- | ------ | ----------- |
+| Home title and the title of its final section | 42 px   | 36 px  | 28 px | 800    | 1.2         |
+| Title of other pages                          | 36 px   | 36 px  | 28 px | 800    | 1.2         |
+| Section heading                               | 32 px   | 32 px  | 24 px | 800    | 1.2         |
+| Title of the featured post                    | 36 px   | 32 px  | 24 px | 800    | 1.2         |
+| Title on a post card                          | 24 px   | 20 px  | 20 px | 800    | 1.35        |
+| Small heading, language name                  | 20 px   | 20 px  | 20 px | 700    | 1.35        |
+| Text beside the falling orange                | 24 px   | 20 px  | 20 px | 500    | 1.6         |
+| Testimonial quote                             | 20 px   | 20 px  | 18 px | 400    | 1.6         |
+| Body text                                     | 16 px   | 16 px  | 16 px | 400    | 2.0         |
+| Card description, field value                 | 16 px   | 16 px  | 16 px | 400    | 1.75        |
+| Menu                                          | 18 px   | 18 px  | 18 px | 600    | 1.4         |
+| Button                                        | 18 px   | 18 px  | 18 px | 800    | 1.4         |
+| Form message                                  | 16 px   | 16 px  | 16 px | 500    | 1.5         |
+| Field label                                   | 14 px   | 14 px  | 14 px | 600    | 1.3         |
+| Hint at a field                               | 14 px   | 14 px  | 14 px | 500    | 1.3         |
 
 On desktop and tablet, the lines in the speech bubbles are 32, 24, 18 and 16 px, in the order English, German, Polish and Spanish. On a phone they are 20, 18, 18 and 16 px.
 
@@ -117,6 +117,7 @@ Letters in headings are slightly tightened, by about 1 px. Letters in body text 
 
 - Spacing inside elements: 8, 10, 16, 26, 34, 44 and 72 px.
 - Corner radius: 5 px for small elements, 8 px for fields, buttons and bubbles, 18 px for post cards.
+- Reading column: text is at most **760 px** wide. Every paragraph respects this limit, also outside the reading column.
 - Margins and gaps between sections are in [08-screens-and-accessibility.md](08-screens-and-accessibility.md).
 
 ## Components

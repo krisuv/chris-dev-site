@@ -1,9 +1,10 @@
+import { setRequestLocale } from 'next-intl/server';
 import type { Metadata } from 'next';
 import './globals.css';
 import { hasLocale, NextIntlClientProvider } from 'next-intl';
 import { routing } from '@/i18n/routing';
 import { notFound } from 'next/navigation';
-import { jetBrainsMono, robotoSans, robotoMono, spaceGrotesk } from './ui/fonts';
+import { dmSans, merriweatherSans } from './ui/fonts';
 import Footer from './ui/components/organisms/Footer';
 import Header from './ui/components/organisms/Header';
 
@@ -26,10 +27,11 @@ export default async function LocaleLayout(props: Props) {
     notFound();
   }
 
+  setRequestLocale(locale);
   return (
     <html lang={locale}>
       <body
-        className={`bg-background text-foreground min-h-full ${robotoSans.variable} ${robotoMono.variable} ${spaceGrotesk.variable} ${jetBrainsMono.variable} antialiased flex flex-col`}
+        className={`bg-background text-foreground min-h-full ${merriweatherSans.variable} ${dmSans.variable} antialiased flex flex-col`}
       >
         <NextIntlClientProvider>
           <Header />

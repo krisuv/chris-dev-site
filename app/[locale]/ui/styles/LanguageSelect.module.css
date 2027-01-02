@@ -15,7 +15,6 @@
   transition: 0.2s;
   cursor: pointer;
   color: var(--color-foreground);
-  font: inherit;
 }
 
 .trigger:hover,
@@ -52,13 +51,12 @@
   padding: 0.3rem 0.45rem;
   color: var(--color-foreground);
   cursor: pointer;
-  font: inherit;
   text-align: left;
 }
 
 .option:hover,
 .option:focus-visible,
 .option[data-selected='true'] {
-  background-color: var(--color-primary-700);
+  background-color: var(--color-switch-selected);
   color: var(--color-foreground);
 }

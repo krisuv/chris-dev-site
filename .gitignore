@@ -51,3 +51,7 @@ node_modules/
 
 # ide
 /.vscode/
+
+
+# ai tools
+.goals/
